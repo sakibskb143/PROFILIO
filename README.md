@@ -1,16 +1,16 @@
 # MD SAKIB | Full Stack Web Developer & Machine Learning Enthusiast
 
-\<p align="center">
-&#x20; \<img src="./public/profile.jpg" width="150" alt="MD Sakib" />
-\</p>
+<p align="center">
+  <img src="./public/profile.jpg" width="150" alt="MD Sakib" />
+</p>
 
-\<h3 align="center">Aspiring Full Stack Web Developer | Machine Learning Enthusiast | Problem Solver\</h3>
+<h3 align="center">Aspiring Full Stack Web Developer | Machine Learning Enthusiast | Problem Solver</h3>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/sakibskb143](https://github.com/sakibskb143)">GitHub\</a> •
-&#x20; \<a href="[https://www.linkedin.com/in/md-sakib-81a510337/](https://www.linkedin.com/in/md-sakib-81a510337/)">LinkedIn\</a> •
-&#x20; \<a href="mailto\:sakibskb143\@gmail.com">Email\</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/sakibskb143">GitHub</a> •
+  <a href="https://www.linkedin.com/in/md-sakib-81a510337/">LinkedIn</a> •
+  <a href="mailto:sakibskb143@gmail.com">Email</a>
+</p>
 
 ---
 
@@ -31,34 +31,28 @@ I enjoy transforming ideas into practical applications, solving programming chal
 ## 🛠️ Technical Skills
 
 **Programming Languages**
-
 - JavaScript (ES6+), Python, C, C++
 
 **Frontend Development**
-
 - HTML5, CSS3, React.js, Next.js
 - Tailwind CSS, Bootstrap, DaisyUI
 - React Router
 
 **Backend Development**
-
 - Node.js, Express.js
 - RESTful APIs, JWT Authentication
 - Firebase Authentication
 
 **Database Management**
-
 - MongoDB, Mongoose, MySQL
 
 **Machine Learning & Data Science**
-
 - NumPy, Pandas, Matplotlib
 - Scikit-learn
 - Data Preprocessing and Exploratory Data Analysis (EDA)
 - Model Training, Evaluation, and Classification
 
 **Tools & Platforms**
-
 - Git, GitHub, VS Code, Postman
 - Vercel, Netlify, Firebase
 
@@ -121,20 +115,33 @@ Bachelor of Science in Computer Science and Engineering
 
 ## 📊 GitHub Overview
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sakibskb143&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sakibskb143\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sakibskb143&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sakibskb143\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Most Used Languages" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sakibskb143&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakibskb143&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
+</p>
 
 ## 🤝 Let's Connect
 
 I'm always open to connecting with developers, sharing knowledge, collaborating on interesting projects, and exploring software development opportunities.
 
-\<p align="center">   \<a href="[https://github.com/sakibskb143](https://github.com/sakibskb143)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/md-sakib-81a510337/](https://www.linkedin.com/in/md-sakib-81a510337/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:sakibskb143\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/sakibskb143">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/md-sakib-81a510337/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sakibskb143@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-\<h3 align="center">"It's time to stop waiting for opportunities and start building them."\</h3>
+<h3 align="center">"It's time to stop waiting for opportunities and start building them."</h3>
 
-\<p align="center">
-&#x20; \<i>Keep Learning. Keep Building. Keep Growing. 🚀\</i>
-&#x20; \<br/>\<br/>
-&#x20; \<sub>Thanks for visiting my GitHub profile!\</sub>
-\</p>
+<p align="center">
+  <i>Keep Learning. Keep Building. Keep Growing. 🚀</i>
+  <br/><br/>
+  <sub>Thanks for visiting my GitHub profile!</sub>
+</p>
