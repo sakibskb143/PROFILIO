@@ -250,7 +250,7 @@ export default function Home() {
           <div className="hero-bottom">
             <div>
               <p className="hero-copy">
-                I’m MD SAKIB — a developer focused on responsive, scalable, and
+                I’m Md Sakib — a developer focused on responsive, scalable, and
                 user-friendly web applications. I enjoy solving complex problems
                 and continuously exploring what’s next.
               </p>
